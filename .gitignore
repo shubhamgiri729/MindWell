@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.log
+
+# Virtual environments
+.venv/
+venv/
+
+# React / Node
+node_modules/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# ML model weights
+*.safetensors
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
